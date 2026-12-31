@@ -1,0 +1,6 @@
+metrica,clave,conjunto,n,exhaustivo,n_pares_evaluados,n_ternas_evaluadas,no_negatividad,identidad,simetria,desigualdad_triangular,max_asimetria,max_exceso,tol,cumple
+Euclidiana (L2),euclidiana,15 puntos del toy en R²,15,True,105,2730,True,True,True,True,0.0,-2.042268754554044e-05,1e-09,True
+Manhattan (L1),manhattan,15 puntos del toy en R²,15,True,105,2730,True,True,True,True,0.0,3.552713678800501e-15,1e-09,True
+Chebyshev (L∞),chebyshev,15 puntos del toy en R²,15,True,105,2730,True,True,True,True,0.0,8.881784197001252e-16,1e-09,True
+Levenshtein (edición),levenshtein,12 códigos textuales,12,True,66,1320,True,True,True,True,0.0,-1.0,1e-09,True
+Euclidiana (L2),euclidiana,30 imágenes de dígitos (64D),30,False,268,6000,True,True,True,True,0.0,0.0,1e-09,True

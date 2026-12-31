@@ -1,0 +1,5 @@
+conjunto,n,d,k,p,altura,nodos_totales,nodos_internos,hojas,vps_internos,vps_hoja,puntos_regulares_hoja,puntos_almacenados,max_puntos_regulares_hoja,min_puntos_regulares_hoja,media_puntos_regulares_hoja,distancias_precomputadas_hoja,flotantes_umbral,dist_construccion,t_construccion_ms,errores_estructura
+Toy 2D,15,2,2,2,2,5,1,4,2,8,5,15,2,1,1.25,20,6,41,0.030700000934302807,0
+Dígitos 8×8 (real),1600,64,8,2,5,341,85,256,170,512,918,1600,4,3,3.5859375,3672,510,14529,19.397500029299408,0
+Sintético 2D agrupado,1900,2,8,2,5,341,85,256,170,512,1218,1900,5,4,4.7578125,4872,510,17529,11.466700001619756,0
+Códigos textuales (Levenshtein),400,variable,8,2,4,85,21,64,42,128,230,400,4,3,3.59375,920,126,2837,32.296899997163564,0

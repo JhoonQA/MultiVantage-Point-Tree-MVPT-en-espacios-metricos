@@ -1,0 +1,21 @@
+{
+  "origen": "sklearn.datasets.load_digits (UCI Optical Recognition of Handwritten Digits)",
+  "n_total": 1797,
+  "n_indice": 1600,
+  "n_consulta": 197,
+  "dimensiones": 64,
+  "clases": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "semilla_mezcla": 42,
+  "nota": "Cada fila es una imagen 8x8 aplanada (64 valores enteros 0..16); la clase es el dígito 0..9."
+}

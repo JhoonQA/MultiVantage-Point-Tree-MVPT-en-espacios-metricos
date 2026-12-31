@@ -1,0 +1,10 @@
+{
+  "n_indice": 1900,
+  "n_consulta": 100,
+  "dimensiones": 2,
+  "grupos": 9,
+  "sigma": 0.55,
+  "separacion": 4.2,
+  "semilla": 42,
+  "nota": "Mezcla de 9 gaussianas 2D (retícula 3x3 implícita en los signos de los centros)."
+}

@@ -1,0 +1,7 @@
+{
+  "n_indice": 400,
+  "n_consulta": 40,
+  "semilla": 42,
+  "construccion": "palabras de 2 a 5 sílabas; consultas = palabra del índice con 1 o 2 ediciones",
+  "nota": "Conjunto sintético para la métrica de edición (Levenshtein); no usa coordenadas."
+}

@@ -1,0 +1,5 @@
+conjunto,n_indice,n_consultas,radios_probados,ks_probados,comparaciones_rango,comparaciones_knn,fallos_rango,fallos_knn,errores_estructura,ok
+Toy 2D (15 puntos),15,1,4,3,4,3,0,0,0,True
+"Dígitos 8×8 (real, 64D)",1600,197,3,4,591,788,0,0,0,True
+Sintético 2D agrupado,1900,100,3,4,300,400,0,0,0,True
+Códigos textuales (Levenshtein),400,40,4,4,160,160,0,0,0,True
